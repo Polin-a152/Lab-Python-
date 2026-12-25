@@ -29,5 +29,5 @@ curl -i http://127.0.0.1:8000/state
 ```
 Ответ: `200`, `{"available":{"A":4},"active_ids":["r2"]}`
 ## GitHub Actions
-- Запуск с ошибкой: ССЫЛКА
-- Запуск после исправления: ССЫЛКА
+- Запуск с ошибкой: https://github.com/Polin-a152/Lab-Python-/actions/runs/51836463375/job/160257021787?pr=1
+- Запуск после исправления: https://github.com/Polin-a152/Lab-Python-/actions/runs/51837881612/job/160297984599?pr=1
