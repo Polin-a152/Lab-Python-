@@ -50,3 +50,5 @@ def test_scenario(client):
     assert client.delete("/reservations/r1").status_code == 204
     assert reserve(client, "r2").status_code == 201
     assert client.get("/state").json() == {"available": {"A": 4}, "active_ids": ["r2"]}
+def test_ci_failure():
+    assert 1 == 2
